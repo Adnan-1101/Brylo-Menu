@@ -366,7 +366,7 @@ body {
 .nav-links {
   list-style: none;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 36px;
   padding: 0 20px;
   margin: 0 auto;
@@ -712,7 +712,7 @@ body {
 
 /* Desktop Dessert Layout Override matching Wireframe */
 @media (min-width: 1024px) {
-  #dessert .item-grid {
+  #dessert .item-grid:not(.dessert-additions) {
     display: flex;
     flex-direction: row;
     align-items: flex-start;
@@ -1033,4 +1033,9 @@ body {
   .menu-badge-svg {
     width: 190px;
   }
+}
+
+/* Additional dessert cards use the standard responsive product grid. */
+.dessert-additions {
+  margin-top: 28px;
 }
