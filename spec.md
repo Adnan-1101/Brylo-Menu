@@ -11,7 +11,7 @@ Browse-only digital menu accessed via QR code (placed on tables) on customer sma
 ## Layout
 - Header: full-width espresso-brown (#4C3734) banner, centered "BRYLO" wordmark (Playfair Display, wide letter-spacing) with "HOUSE" in a small ribbon/banner shape underneath
 - Below header: centered outlined pill/badge shaped button reading "MENU" (decorative border, like a label)
-- Category nav bar below that: All | ESPRESSO | V60 | MATCHA & COLD | DESSERT | WATER — horizontal, underlined active state, thin divider line under the whole nav
+- Category nav bar below that: All | ESPRESSO | V60 | MATCHA & COLD | DESSERT | CAKES | COOKIES | SANDWICH | COFFEE BEANS | WATER — horizontal, underlined active state, thin divider line under the whole nav
 - Nav is horizontally scrollable on narrow screens (overflow-x: auto; white-space: nowrap) instead of wrapping to multiple lines
 - Item grid: responsive — 4 columns on desktop/iPad landscape, 2-3 columns on tablet portrait/large phones, 1-2 columns on small phones (CSS Grid + media queries)
 - Each card = photo (square-ish, rounded corners) + item name (bold) + price below in italics
@@ -48,9 +48,9 @@ Browse-only digital menu accessed via QR code (placed on tables) on customer sma
 *Every V60 is served hot or iced at the same price.*
 | Item | Price |
 |---|---|
-| Origin | AED 27.00 |
-| Chacleet | AED 37.00 |
-| House Blend | AED 37.00 |
+| Origin | AED 32.00 |
+| Chacleet | AED 42.00 |
+| House Blend | AED 42.00 |
 
 ### MATCHA & COLD
 | Item | Price |
@@ -70,9 +70,23 @@ Browse-only digital menu accessed via QR code (placed on tables) on customer sma
 ### DESSERT
 | Item | Price |
 |---|---|
-| Ice Cream Cheesecake (Passion Fruit / Berry / Lotus) — 3 pc | AED 27.00 |
-| Ice Cream Cheesecake (Passion Fruit / Berry / Lotus) — 5 pc | AED 40.00 |
+| Ice Cream Cheesecake (Passion Fruit / Lotus / Rutab / Coconut) — 3 pc | AED 27.00 |
+| Ice Cream Cheesecake (Passion Fruit / Lotus / Rutab / Coconut) — 5 pc | AED 40.00 |
+| Berry Ice Cream Cheesecake — 4 pc | AED 33.00 |
 | Mini Almond French Toast | AED 24.00 |
+| Pecan Ice Cream with Topping — 4 pc | AED 42.00 |
+
+### CAKES
+| Item | Serving | Price |
+|---|---|---|
+| Lemon Cake | 2 pieces | AED 28.00 |
+| Date Cake | 2 pieces | AED 28.00 |
+
+### COOKIES
+| Item | Serving | Price |
+|---|---|---|
+| Nutella Cookies | 4 pieces | AED 28.00 |
+| Kinder Cookies | 4 pieces | AED 28.00 |
 
 ### WATER (Mineral Water)
 | Item | Price |
