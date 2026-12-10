@@ -70,8 +70,8 @@ Browse-only digital menu accessed via QR code (placed on tables) on customer sma
 ### DESSERT
 | Item | Price |
 |---|---|
-| Ice Cream Cheesecake (Passion Fruit / Lotus / Rutab / Coconut) — 3 pc | AED 27.00 |
-| Ice Cream Cheesecake (Passion Fruit / Lotus / Rutab / Coconut) — 5 pc | AED 40.00 |
+| Passion Fruit Ice Cream Cheesecake — 4 pc | AED 42.00 |
+| Lotus Ice Cream Cheesecake — 4 pc | AED 42.00 |
 | Berry Ice Cream Cheesecake — 4 pc | AED 33.00 |
 | Mini Almond French Toast | AED 24.00 |
 | Pecan Ice Cream with Topping — 4 pc | AED 42.00 |
