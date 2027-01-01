@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Brylo House Menu</title>
   <meta name="description"
-    content="The full Brylo House menu - espresso, V60 pour-over, matcha and cold drinks, desserts and water.">
+    content="The full Brylo House menu - hot chocolate, espresso, V60 pour-over, matcha and cold drinks, desserts and water.">
   <meta name="theme-color" content="#E5E4E2">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=1.10">
@@ -26,6 +26,7 @@
   <nav class="category-nav">
     <ul class="nav-links">
       <li><a href="#top" class="active" data-target="top">All</a></li>
+      <li><a href="#chocolate-lovers" data-target="chocolate-lovers">CHOCOLATE LOVERS</a></li>
       <li><a href="#espresso" data-target="espresso">ESPRESSO</a></li>
       <li><a href="#v60" data-target="v60">V60</a></li>
       <li><a href="#matcha" data-target="matcha">MATCHA & COLD</a></li>
@@ -40,6 +41,20 @@
 
   <main class="menu-content" id="top">
     <h1 class="visually-hidden">Brylo House Menu</h1>
+    <!-- CHOCOLATE LOVERS -->
+    <section id="chocolate-lovers" class="menu-section">
+      <div class="section-header">
+        <h2>CHOCOLATE LOVERS</h2>
+      </div>
+      <div class="item-grid">
+        <div class="menu-item" tabindex="0" data-desc="Rich, velvety hot chocolate topped with whipped cream and a dusting of cocoa.">
+          <img src="assets/hot-chocolate.jpg" alt="Classic Chocolate" class="item-image" loading="eager">
+          <h3 class="item-name">Classic Chocolate</h3>
+          <p class="item-price">AED 32.00</p>
+        </div>
+      </div>
+    </section>
+
     <!-- ESPRESSO -->
     <section id="espresso" class="menu-section">
       <div class="section-header">
@@ -144,11 +159,6 @@
         <div class="menu-item" tabindex="0" data-desc="Earthy matcha meets silky steamed milk in a warm, creamy cup with a gently sweet finish.">
           <img src="assets/hot-matcha.jpg" alt="Hot Matcha" class="item-image" loading="lazy">
           <h3 class="item-name">Hot Matcha</h3>
-          <p class="item-price">AED 32.00</p>
-        </div>
-        <div class="menu-item" tabindex="0" data-desc="Rich, velvety hot chocolate topped with whipped cream and a dusting of cocoa.">
-          <img src="assets/hot-chocolate.jpg" alt="Classic Chocolate" class="item-image" loading="lazy">
-          <h3 class="item-name">Classic Chocolate</h3>
           <p class="item-price">AED 32.00</p>
         </div>
         <div class="menu-item" tabindex="0" data-desc="Matcha over ice, crowned with a cloud of lightly sweetened cold foam that melts into every sip.">
